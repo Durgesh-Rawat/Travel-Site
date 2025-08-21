@@ -13,7 +13,7 @@ export default function Home() {
           const newUser = {name,email,message};
           
    try {
-      const res = await fetch("http://localhost:5000/travel", {
+      const res = await fetch("https://travel-site-backend-y4ku.onrender.com/travel", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newUser), 
